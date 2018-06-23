@@ -167,22 +167,35 @@
 ## Assets Needed
 
 ### 2D
-	- Textures
-		- Environment Textures
-	- Heightmap data (If applicable)
-		- List required data required - Example: DEM data of the entire UK.
-	- Etc.
+### Logos and promotional
+* Logos
+* Banners
+* Memes
+### Textures/Materials
+* Wall, floors, ceilings for each level's room template (TBD)
+* Body art for main character (tatoos/brands) (TBD)
+* Items (TBD)
+* Monsters (TBD)
+* Props (TBD)
 ### 3D
-	- Characters List
-		- Character #1
-		- Character #2
-		- Character #3
-		- etc.
-	- Environmental Art Lists
-		- Example #1
-		- Example #2 
-		- Example #3
-		- etc.
+#### Dumuzid the Shepherd
+* Head features based on Desmond model
+* Naked and/or loincloth model
+* Clothed model (clothing should be appropriate for a god that was a shepherd - such as very nice robes or fine leather perhaps with gold or silver accents. Research into this is still pending)
+#### Namtar, god of Fate
+##### Option 1
+* Old, gray, haggard
+* aloof - he plays the part and says his lines but he already knows the outcome so he does not share the players enthusiasm for escaping from the underworld
+* Reference: [Man of La Mancha](http://latimesblogs.latimes.com/.a/6a00d8341c630a53ef0167625852d2970b-600wi)
+* Reference: [King Haggard](https://vignette.wikia.nocookie.net/villains/images/4/4b/King_Haggard.jpg/revision/latest?cb=20170310233008)
+##### Option 2
+* Muscular
+* Soldier like
+#### Monsters
+* TBD
+* Underworld creatures, heavy emphasis on spirits, skeletons, and demons
+* May include bugs, rodents (TBD)
+
 ### Sound
 	- Sound List (Ambient)
 		- Outside
