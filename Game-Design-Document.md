@@ -1,86 +1,39 @@
-You're Perfect Studio
-
+# Dumuzid by You're Perfect Studio
 Revision: 2018-07-22
 
 GDD Template Written by: Benjamin “HeadClot” Stanley
 
+## Overview
+### Theme / Setting / Genre
+	- Dumuzid is a first-person action/RPG/maze runner with some horror themes that takes place in the ancient Mesopotamian underworld (also known as Irkalla). The player will play as the god Dumuzid the Shepherd as he attempts to leave Irkalla following the events described in the Sumerian story The Descent of Inanna.
 
-Overview
-Theme / Setting / Genre
 Core Gameplay Mechanics Brief
-Targeted platforms
-Monetization model (Brief/Document)
-Project Scope
-Influences (Brief)
-- <Influence #1>
-- <Influence #2>
-- <Influence #3>
-- <Influence #4>
-The elevator Pitch
-Project Description (Brief):
-Project Description (Detailed)
-What sets this project apart?
-Core Gameplay Mechanics (Detailed)
-- <Core Gameplay Mechanic #1>
-- <Core Gameplay Mechanic #2>
-- <Core Gameplay Mechanic #3>
-- <Core Gameplay Mechanic #4>
-Story and Gameplay
-Story (Brief)
-Story (Detailed)
-Gameplay (Brief)
-Gameplay (Detailed)
-Assets Needed
-- 2D
-- 3D
-- Sound
-- Code
-- Animation
-Schedule
-- <Object #1>
-- <Object #2>
-- <Object #3>
-- <Object #4>
+	- Gameplay is inspired by the Atari 2600 game SecretQuest
+	- Each level is a maze, the player must locate a password in one room, give it in a second room, and then exit through a gate to the next level
+	- Life depleats at a constant rate in addition to player damage by enemies
+	- Magic increases slightly at a constant rate (very slowly)
+	- Attacking enemies uses magic
+	- Enemies drop health and magic recharge items
+	- Creating save games uses magic (tentative)
+	- Non-violent play will be possible but due to the maze structure, health contantly depleting, and potentially agressive enemies will use a different skill set than violent play.
 
+## Targeted platforms
+	- Windows/Linux
+	- Mac (TBD)
+	- Atari VCS
+	- Android (lower priority)
+	- Really any platform than we can get on
 
+## Monetization model (Brief/Document) 
+	- Dumuzid will be sold as a traditional stand alone game without ads, micro-transactions, or user data collection.
+	- Sales will primarily be through platform-specific channels (ie Steam, Play Store, etc.)
+	- A free version of the first level (a demo version) may be made available (TBD)
+	- Patreon subscriptions (subscribers receive various benefits such as ealy test versions, unused assets)
 
-
-
-Overview
-
-Theme / Setting / Genre
-	- <Insert Theme here>
-Core Gameplay Mechanics Brief
-	- <Gameplay Mechanic #1>
-	- <Gameplay Mechanic #2>
-	- <Gameplay Mechanic #3>
-	- <Gameplay Mechanic #4>
-Targeted platforms
-	- <Example Platform #1 Here>
-	- <Example Platform #2 Here>
-	- <Example Platform #3 Here>
-
-Monetization model (Brief/Document) 
-- <Monetization Type> (Premium, Paid Alpha/Beta/Final, Ad Driven, Micro-transactions, Subscription, etc.)
-	- <Link to Monetization Document> 
-(How do you plan to monetize the game?)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Project Scope 
-	- <Game Time Scale>
-		- Cost? (How much will it cost?)
+## Project Scope 
+	- While we are not under strict time constraints we aim to have at least a playable demo of the first couple levels ready for the launch of the Atari VCS console (expected Summer of 2019)
+	- Development costs will be kept to a minimum. Some contributors are volunteers and others are on a share-based profit sharing system.
+	- Fixed costs: GitHub $25/mo(+$9/user if more than 5 users)
 - Time Scale (How long will it take to make this game?)
 - <Team Size>
 	- <Core Team>
