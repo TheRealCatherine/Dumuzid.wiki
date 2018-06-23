@@ -46,80 +46,42 @@ GDD Template Written by: Benjamin “HeadClot” Stanley
 * You're Perfect Studio is an uncorporated, unafilliated loose-knit collection of professionals working together under agreement and is not currently a legal entity. This wil be reevaluated as revenues and team size change.
 
 
-Influences (Brief)
-	- <Influence #1>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-- /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #2>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-		- /Explain Why in 1 Paragraph or less/
-- /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #3>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-- /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #4>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-		- /Explain Why in 1 Paragraph or less/
-- /Explain why this is an influence in 1 Paragraph or less/
+## Influences (Brief)
+### SecretQuest
+* [SecretQuest](https://en.wikipedia.org/wiki/Secret_Quest) was the last game made for the Atari 2600 console.
+* High level gameplay mechanics are very similar, fight monsters to get power ups, find codes to open gate to the next level.
+* Level layouts where possible directly influenced by SecretQuest maps
+### The Descent of Inanna
+* [The Descent of Inanna](https://en.wikipedia.org/wiki/Inanna#Descent_into_the_Underworld) is a Mesopotamian story about the goddess of love, fertility, and war Inanna.
+* In this story she condemns her husband Dumuzid to take her place in the underworld.
+* Dumuzid's sister agrees to take his place and now Dumuzid can leave - but he must go through the maze to exit.
 
-The elevator Pitch
-<A one sentence pitch for your game.> 
-Pretend that your were pitching your game to a executive going to the elevator. You have less than 60 Seconds.
+## Project Description 
 
-Project Description (Brief):
+### The elevator Pitch
+
+* Dumuzid is a first person action/adventure/mazerunner influenced by SecretQuest, the last Atari 2600 game released, and ancient Sumerian mythology. It features an option for non-violent gameplay. In addition to developers and artists, experts in Mesopotamian literature, language, and culture are being consulted during the design and implementation.
+
+
+### Project Description (Brief):
 
 <Two Paragraphs at least>
 <No more than three paragraphs>
 
-
-
-
-
-
-
-Project Description (Detailed)
+### Project Description (Detailed)
 
 <Four Paragraphs or more If needs be>
 <No more than six paragraphs>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-What sets this project apart?
+## What sets this project apart?
 	- <Reason #1>
 	- <Reason #2>
 	- <Reason #3>
 	- <Reason #4>
 	- <etc.>
-Core Gameplay Mechanics (Detailed)
+
+## Core Gameplay Mechanics (Detailed)
 	- <Core Gameplay Mechanic #1>
 		- <Details>
 			/Describe in 2 Paragraphs or less/
@@ -143,49 +105,34 @@ Core Gameplay Mechanics (Detailed)
 
 
 
+## Story and Gameplay
 
-
-Story and Gameplay
-
-Story (Brief)
+### Story (Brief)
 
 <The Summary or TL;DR version of below>
-Story (Detailed)
+
+### Story (Detailed)
 
 <Go into as much detail as needs be>
 <Spare no detail>
 <Use Mind Mapping software to get your point across>
 
-Gameplay (Brief)
+### Gameplay (Brief)
 <The Summary version of below>
-Gameplay (Detailed)
+### Gameplay (Detailed)
 <Go into as much detail as needs be>
 <Spare no detail>
 <Combine this with the game mechanics section above>
 
+## Assets Needed
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Assets Needed
-
-- 2D
+### 2D
 	- Textures
 		- Environment Textures
 	- Heightmap data (If applicable)
 		- List required data required - Example: DEM data of the entire UK.
 	- Etc.
-- 3D
+### 3D
 	- Characters List
 		- Character #1
 		- Character #2
@@ -196,7 +143,7 @@ Assets Needed
 		- Example #2 
 		- Example #3
 		- etc.
-- Sound
+### Sound
 	- Sound List (Ambient)
 		- Outside
 			- Level 1
@@ -210,7 +157,7 @@ Assets Needed
 			- etc.
 
 
-- Sound List (Player)
+### Sound List (Player)
 		- Character Movement Sound List
 			- Example 1
 			- Example 2
@@ -224,14 +171,14 @@ Assets Needed
 			- Example 2
 			- etc.
 
-- Code
+### Code
 	- Character Scripts (Player Pawn/Player Controller)
 	- Ambient Scripts (Runs in the background)
 	- Example
-- NPC Scripts
+### NPC Scripts
 	- Example
 	- etc.
-- Animation
+### Animation
 	- Environment Animations 
 		- Example
 		- etc.
@@ -244,7 +191,7 @@ Assets Needed
 			- etc.
 
 
-Schedule
+## Schedule
 	- <Object #1>
 		- Time Scale
 			- Milestone 1
