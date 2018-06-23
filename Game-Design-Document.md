@@ -5,65 +5,45 @@ GDD Template Written by: Benjamin “HeadClot” Stanley
 
 ## Overview
 ### Theme / Setting / Genre
-	- Dumuzid is a first-person action/RPG/maze runner with some horror themes that takes place in the ancient Mesopotamian underworld (also known as Irkalla). The player will play as the god Dumuzid the Shepherd as he attempts to leave Irkalla following the events described in the Sumerian story The Descent of Inanna.
+* Dumuzid is a first-person action/RPG/maze runner with some horror themes that takes place in the ancient Mesopotamian underworld (also known as Irkalla). The player will play as the god Dumuzid the Shepherd as he attempts to leave Irkalla following the events described in the Sumerian story The Descent of Inanna.
 
-Core Gameplay Mechanics Brief
-	- Gameplay is inspired by the Atari 2600 game SecretQuest
-	- Each level is a maze, the player must locate a password in one room, give it in a second room, and then exit through a gate to the next level
-	- Life depleats at a constant rate in addition to player damage by enemies
-	- Magic increases slightly at a constant rate (very slowly)
-	- Attacking enemies uses magic
-	- Enemies drop health and magic recharge items
-	- Creating save games uses magic (tentative)
-	- Non-violent play will be possible but due to the maze structure, health contantly depleting, and potentially agressive enemies will use a different skill set than violent play.
+### Core Gameplay Mechanics Brief
+* Gameplay is inspired by the Atari 2600 game SecretQuest
+* Each level is a maze, the player must locate a password in one room, give it in a second room, and then exit through a gate to the next level
+* Life depleats at a constant rate in addition to player damage by enemies
+* Magic increases slightly at a constant rate (very slowly)
+* Attacking enemies uses magic
+* Enemies drop health and magic recharge items
+* Creating save games uses magic (tentative)
+* Non-violent play will be possible but due to the maze structure, health contantly depleting, and potentially agressive enemies will use a different skill set than violent play.
 
 ## Targeted platforms
-	- Windows/Linux
-	- Mac (TBD)
-	- Atari VCS
-	- Android (lower priority)
-	- Really any platform than we can get on
+* Windows/Linux
+* Mac (TBD)
+* Atari VCS
+* Android (lower priority)
+* Really any platform than we can get on
 
 ## Monetization model (Brief/Document) 
-	- Dumuzid will be sold as a traditional stand alone game without ads, micro-transactions, or user data collection.
-	- Sales will primarily be through platform-specific channels (ie Steam, Play Store, etc.)
-	- A free version of the first level (a demo version) may be made available (TBD)
-	- Patreon subscriptions (subscribers receive various benefits such as ealy test versions, unused assets)
+* Dumuzid will be sold as a traditional stand alone game without ads, micro-transactions, or user data collection.
+* Sales will primarily be through platform-specific channels (ie Steam, Play Store, etc.)
+* A free version of the first level (a demo version) may be made available (TBD)
+* Patreon subscriptions (subscribers receive various benefits such as ealy test versions, unused assets)
 
 ## Project Scope 
-	- While we are not under strict time constraints we aim to have at least a playable demo of the first couple levels ready for the launch of the Atari VCS console (expected Summer of 2019)
-	- Development costs will be kept to a minimum. Some contributors are volunteers and others are on a share-based profit sharing system.
-	- Fixed costs: GitHub $25/mo(+$9/user if more than 5 users)
-- Time Scale (How long will it take to make this game?)
-- <Team Size>
-	- <Core Team>
-		- Team Member name?
-			- What does he/she do?
-			- <Cost to employ them full time or part time>
-		- etc. 
-(List as many core team members as you need to)
-- <Marketing Team>
-		- Team Member name?
-			- What does he/she do?
-			- <Cost to employ them full time or part time>
-		- Etc.
-(List as many marketing team members as you need to)
-	- <Licenses / Hardware / Other Costs>
-	- <Total Costs with breakdown>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Time
+* While we are not under strict time constraints we aim to have at least a playable demo of the first couple levels ready for the launch of the Atari VCS console (expected Summer of 2019)
+* Estimated development time is 1-3 years depending on team cohesion, team size, investments, and other factors
+### Development Costs
+* Development costs will be kept to a minimum. Some contributors are volunteers and others are on a share-based profit sharing system (to be described in another document).
+* Fixed costs: GitHub $25/mo(+$9/user if more than 5 users), Unreal royalties depending on sales, Marketplace assets, Business start up costs (when possible)
+### Team
+* The core team currently consists of the co-founders of You're Perfect Studio, Catherine and Katrina.
+* Our team will grow and shrink over time. People are free to join and leave at any time.
+* Many team members will be students
+* Team will generally be culturally, racially, ethnically, sexually, and otherwise diverse.
+* Team member roles may change over time as the team size changes or as individual interestes change. As co-founders of You're Perfect Studio Catherine and Katrina will act as project managers on this project.
+* You're Perfect Studio is an uncorporated, unafilliated loose-knit collection of professionals working together under agreement and is not currently a legal entity. This wil be reevaluated as revenues and team size change.
 
 
 Influences (Brief)
