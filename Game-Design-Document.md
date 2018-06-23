@@ -187,7 +187,7 @@
 * Old, gray, haggard
 * aloof - he plays the part and says his lines but he already knows the outcome so he does not share the players enthusiasm for escaping from the underworld
 * Reference: [Man of La Mancha](http://latimesblogs.latimes.com/.a/6a00d8341c630a53ef0167625852d2970b-600wi)
-* Reference: [King Haggard](https://vignette.wikia.nocookie.net/villains/images/4/4b/King_Haggard.jpg/revision/latest?cb=20170310233008)
+* Reference: King Haggard: [1](https://vignette.wikia.nocookie.net/villains/images/4/4b/King_Haggard.jpg/revision/latest?cb=20170310233008), [2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwS43VJdGDpUEwZADmVAo1X5TTE2EumHAwK56znDg32iWsw_03), [3](https://i.imgur.com/TfgpTJb.jpg) [4](https://i.vimeocdn.com/video/522471268_780x439.jpg)
 ##### Option 2
 * Muscular
 * Soldier like
