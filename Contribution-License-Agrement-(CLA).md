@@ -49,3 +49,55 @@ case, the term “You” in this Agreement will refer to You and the employer co
 change employers in the future and desire to Submit additional Submissions for the new
 employer, then You agree to secure permission from the new
 employer before Submitting those Submissions.
+
+## Licenses
+### Copyright License
+* You grant You're Perfect, and those who receive the Submission directly
+or indirectly from You're Perfect, a perpetual, worldwide, non-exclusive, royalty-free,
+irrevocable license in the Submission to reproduce, prepare derivative works of, publicly
+display, publicly perform, and distribute the Submission and such derivative works, and
+to sublicense any or all of the foregoing rights to third parties.
+### Patent License
+* You grant You're Perfect, and those who receive the Submission directly or
+indirectly from You're Perfect, a perpetual, worldwide, non-exclusive, royalty-free,
+irrevocable license under Your patent claims that are necessarily infringed by the
+Submission or the combination of the Submission with the Project to which it was
+Submitted to make, have made, use, offer to sell, sell and import or otherwise dispose
+of the Submission alone or with the Project.
+### Other Rights Reserved
+* Each party reserves all rights not expressly granted in this
+Agreement. No additional licenses or rights whatsoever (including, without limitation,
+any implied licenses) are granted by implication, exhaustion, estoppel or otherwise.
+## Representations and Warranties
+* You represent that You are legally entitled to grant the above licenses. You represent that each of
+Your Submissions is entirely Your original work (except as You may have disclosed under
+Section 3). You represent that You have secured permission from Your employer to make the
+Submission in cases where Your Submission is made in the course of Your work for Your
+employer or Your employer has intellectual property rights in Your Submission by contract or
+applicable law. If You are making this Agreement on behalf of Your employer, You represent
+and warrant that You have the necessary authority to bind the listed employer to the obligations
+contained in this Agreement. You are not expected to provide support for Your Submission,
+unless You choose to do so.
+* UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO
+IN WRITING, AND EXCEPT FOR THE WARRANTIES EXPRESSLY STATED IN
+SECTIONS 3, 4, AND 6, THE SUBMISSION PROVIDED UNDER THIS AGREEMENT IS
+PROVIDED WITHOUT WARRANTY OF ANY KIND, INCLUDING, BUT NOT LIMITED
+TO, ANY WARRANTY OF NONINFRINGEMENT, MERCHANTABILITY, OR FITNESS
+FOR A PARTICULAR PURPOSE.
+## Notice to You're Perfect
+* You agree to notify You're Perfect in writing of any facts or circumstances of which You later become
+aware that would make Your representations in this Agreement inaccurate in any respect.
+## Information about Submissions
+* You agree that contributions to Projects and information about contributions may be maintained
+indefinitely and disclosed publicly, including Your name and other information that You submit
+with Your Submission.
+## Governing Law/Jurisdiction
+* This Agreement is governed by the laws of the State of Mississippi, and the parties consent to
+exclusive jurisdiction and venue in the federal courts sitting in Hancock County, Mississippi, unless
+no federal subject matter jurisdiction exists, in which case the parties consent to exclusive
+jurisdiction and venue in the Superior Court of New Orleans, Louisiana. The parties waive all
+defenses of lack of personal jurisdiction and forum non-conveniens.
+## Entire Agreement/Assignment
+* This Agreement is the entire agreement between the parties, and supersedes any and all prior
+agreements, understandings or communications, written or oral, between the parties relating to
+the subject matter hereof. This Agreement may be assigned by You're Perfect.
