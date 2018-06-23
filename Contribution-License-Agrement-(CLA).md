@@ -4,7 +4,7 @@ It is our intent that contributors be able to retain as many rights as possible 
 
 We also hope to slowly release as many assets as possible under a Creative Commons 0 (CC0) license, which is public domain license. Most assets will not be immediately released under this license by the project but will instead be made availble some time after the game release. During development some assets, espeically unused ones, may be made available by the project under a CC0 license to encourage Patreon donations to the project. In order to facilitate these CC0 releases, the works must first be licensed to us under such an agreement.
 
-
+Note, the above section is not a legal part of the agreement and exists to clarify the purpose of the Contribution License Agreement (below) for those contributing to the project.
 
 # Contribution License Agreement
 
