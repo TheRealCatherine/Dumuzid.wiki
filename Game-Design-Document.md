@@ -1,7 +1,6 @@
 # Dumuzid by You're Perfect Studio
-Revision: 2018-07-22
-
-GDD Template Written by: Benjamin “HeadClot” Stanley
+* Revision: 2018-07-22
+* [GDD Template Written by: Benjamin “HeadClot” Stanley](https://docs.google.com/document/d/1-I08qX76DgSFyN1ByIGtPuqXh7bVKraHcNIA25tpAzE/edit?usp=sharing)
 
 ## Overview
 ### Theme / Setting / Genre
@@ -60,7 +59,7 @@ GDD Template Written by: Benjamin “HeadClot” Stanley
 
 ### The elevator Pitch
 
-* Dumuzid is a first person action/adventure/mazerunner influenced by SecretQuest, the last Atari 2600 game released, and ancient Sumerian mythology. It features an option for non-violent gameplay. In addition to developers and artists, experts in Mesopotamian literature, language, and culture are being consulted during the design and implementation.
+* Dumuzid is a first person action/adventure/mazerunner influenced by SecretQuest, the last Atari 2600 game released. It tells an original story based on ancient Sumerian mythology and features an option for non-violent gameplay. Experts in Mesopotamian literature, language, and culture are being consulted during the design and implementation.
 
 
 ### Project Description (Brief):
@@ -75,34 +74,75 @@ GDD Template Written by: Benjamin “HeadClot” Stanley
 
 
 ## What sets this project apart?
-	- <Reason #1>
-	- <Reason #2>
-	- <Reason #3>
-	- <Reason #4>
-	- <etc.>
+* Original story
+* Heavily researched Sumerian themes
+* Mechanics influenced by an Atari 2600 game
+* Hopeful timing coinciding with Atari VCS console launch
+* Many assets will be released under CC0 (public domain) licenses during development
+* Some time after release all original assets will be released under CC0 or BSD licenses.
+
 
 ## Core Gameplay Mechanics (Detailed)
-	- <Core Gameplay Mechanic #1>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #2>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #3>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #4>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-
+### There are 8 levels
+* Just like in SecretQuest there will be 8 levels
+* According to Mesopotamian mythology there are 7 gates in the underworld that one must pass through
+* Each level will exist between these gates
+### Each level is a maze
+* In early or otherwise easy levels the rooms should look identical or nearly identical to increase player disorientation
+* No in-game map will be provided (may be an option on super easy mode? TBD)
+### Each level is a different theme
+* The first level will take place inside of a structure that, according to our story, influenced the design of the [Ishtar Gate](https://en.wikipedia.org/wiki/Ishtar_Gate)
+* The second level will take place outside of The Great City of the Dead (but still in the underworld).
+* Ideas for level themes include forest, mountains, river, caves
+### Level rewards
+* The player will start off naked or nearly naked and be given his Shepher staff at the start and will have an item returned to him at each gate by Namtar, the god of Fate (this parallels an important part of the Descent of Inanna)
+* New items will allow the player abilities such as running, sneaking, blocking, saving their game
+* Players may recieve health or magic bonuses for playing in certain styles (ie non-violent but TBD) in order to ensure they have a fair chance at the next level since they didn't get any power ups in the previous level
+### One monster per room
+* Each room will have one monster or type of monster (ie it may have one demon or a small group of spiders)
+* Monsthers will stay in their rooms
+* Monsters will not respawn
+### Killing monsters
+* Killing the last (or only) monster in a room will drop a health or magic regen item
+* Some drop a 1x item and some drop a 4x (or 4 1x regen items)
+* (TBD) a random monster in rooms with multiple monsters will be the 'boss' and killing that one will clear the room
+* Some monsters may get more aggressive toward violent-route players or more passive toward non-violent players
+### Player health
+* Player health will degenerate at a constant rate. The player is in the underworld so while he was bathed in the Water of Life at the beginning, his life is slowly draining away.
+* The player will start with enough life to complete the first level non-violently assuming they do not get very lost in the maze
+* Enemy attacks cause damage to player health
+### Player magic
+* Player magic will very slowly _increase_ at a constant rate
+* All attacks (even mellee) will deplete player magic
+* Save games will be available anywhere but will use magic
+* If the player attacks and their magic level is not sufficent they will do damage if its a melee attack, but 1/100th normal or some other extremely low number
+### Save Games
+* Player will be able to save anywhere
+* Saving depletes player magic (amount TBD)
+* Saves only available after completing the first level
+* Item given at the beginning of Level 2 allows save game
+* Player will start level 2 with at least enough magic to save (perhaps not guaranteed on hard mode?)
+### Speed run timer
+* A speed run timer will be available
+* It will only track time when the user has control and will track level time and overall time separately
+* Optionally have game write times to a text file during play that can be monitored by streaming overlays for integration
+### Non-Violent gameplay
+* Uerers will be able to choose to simply avoid monsters by running, sneaking, etc. rather than attacking
+* This turns the game into more of a timed maze like game with hazards that have different avoidance stratagies
+* Users will have the option of voluntary or forced non-violence
+* In voluntairy non-violence the player _can_ attack monsters and simply chooses not to (and may receive rewards at end of level for non-violent play)
+* In forced non-violence the player has no attack moves
+* Early levels will feature relatively tame creatures like non agressive spiders or rats that keep to themselves
+* Later levels will feature skeletons, troubled souls, demons, etc.
+### Timed exit
+* Users must locate a code in each level of increasing complexity
+* This code (TBD) will be a cuneiform symbol or series of symbols
+* They must give this/these symbol(s) to the gatekeeper who waits in one room of the maze
+* Once given correctly, the player will have a very short window of time to escape
+* In all levels once the player has given the code all remaining monsters will vanish
+* In some levels there may be a hazard such as rising water or flames that will consume the player if they do not escape in time
+### Boss battles
+* There are currently no plans for "boss battles" though this may change as development progresses
 
 
 ## Story and Gameplay
