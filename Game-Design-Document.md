@@ -197,18 +197,8 @@
 * May include bugs, rodents (TBD)
 
 ### Sound
-	- Sound List (Ambient)
-		- Outside
-			- Level 1
-			- Level 2 
-			- Level 3
-			- etc.
-		- Inside
-			- Level 1
-			- Level 2
-			- Level 3
-			- etc.
-
+#### Music
+* TBD - a local dark ambient EDM artist is preparing a sample to evaluate, other options may be explored
 
 ### Sound List (Player)
 		- Character Movement Sound List
@@ -245,24 +235,22 @@
 
 
 ## Schedule
-	- <Object #1>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #2>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #3>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #4>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-
+### Founding
+* Studio and project founded Wednesday, June 13 2018
+### TBD
+### September 1st, 2018
+* Functional level 1 prototype
+* Should include combat, health, magic, basic speed run timer
+* May include Marketplace assets and placeholders
+* Should have very basic AI that will just move the enemies around and attack only if the player comes too close (bonus points: enemies get more agressive toward agressive players)
+* No intro sequence yet
+* code location, entering, and evacuation should work
+* voluntairy non-violent play option should work
+* sounds for attacks, items, monsters (may be placeholder)
+### June 12, 2019
+* First level demo complete
+* Should include reasonably final versions of combat, monsters, items
+* Should include an intro sequence
+* should include reasonably final music and sound effects
+* At least one more level fully functional beyond the first
+* Save game support not necessary yet
