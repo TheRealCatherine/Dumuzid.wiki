@@ -153,9 +153,9 @@
 
 Dumuzid begins in an ornate room in which rains shimmering irrescent water and the floor is flooded. He has been bathed in the water of life and is now alive again, after having been dead all winter. He stands naked (or wearing only a loincloth) and somewhat dissoriented.
 
-He exits this room to find himself on a long processional walkway.![image](/uploads/06ed97336a2e8cd6748198d24610c047/image.png) The atmosphere and lighting are unnatural and unsetteling. The scale of eerything is huge.
+He exits this room to find himself on a long processional walkway. The atmosphere and lighting are unnatural and unsetteling. The scale of eerything is huge.
 
-A large closed (and unopenable) gate stands one end, it leads to the Great City of the Dead and the Palace of [Ereshkigal](https://en.wikipedia.org/wiki/Ereshkigal) - and on the other end lies a gatehouse made of Lapis Lazuli![image](/uploads/d7877eab154b87d75f354950b4177f11/image.png). Within the context of our story, the Babylonion Ishtar Gate will have been inspired by this gate - from tales of the very few that have ever come back from Irkalla.
+A large closed (and unopenable) gate stands one end, it leads to the Great City of the Dead and the Palace of [Ereshkigal](https://en.wikipedia.org/wiki/Ereshkigal) - and on the other end lies a gatehouse made of Lapis Lazuli. Within the context of our story, the Babylonion Ishtar Gate will have been inspired by this gate - from tales of the very few that have ever come back from Irkalla.
 
 He is being approached by two people. One an older, haggard looking man and one a beautiful young woman. The young woman identifies herself as his sister and explains that she is there to take his place. She says that she was able to bring his shepherd staff along with her on the journey to return it to him to help him on the coming journey. It's dangerous to go alone, afterall. 
 
