@@ -1,5 +1,5 @@
 # Dumuzid by You're Perfect Studio
-* Revision: 2018-07-22
+* Revision: 2018-07-23
 * [GDD Template Written by: Benjamin “HeadClot” Stanley](https://docs.google.com/document/d/1-I08qX76DgSFyN1ByIGtPuqXh7bVKraHcNIA25tpAzE/edit?usp=sharing)
 
 ## Overview
@@ -147,22 +147,41 @@
 
 ## Story and Gameplay
 
-### Story (Brief)
+### Story
 
-<The Summary or TL;DR version of below>
+[Ishtar](https://en.wikipedia.org/wiki/Inanna) has sentenced her husband, [Dumuzid](https://en.wikipedia.org/wiki/Dumuzid) to take her place in [Irkalla](https://en.wikipedia.org/wiki/Ancient_Mesopotamian_Underworld) following the events described in [The Descent of Inanna](https://en.wikipedia.org/wiki/Inanna). Dumuzid's sister, [Geshtinanna](https://en.wikipedia.org/wiki/Geshtinanna) has volunteered to take Dumuzid's place in Irkalla for half of the year so that he may reunite with Ishtar and bring fertility back to the earth following the winter.
 
-### Story (Detailed)
+Dumuzid begins in an ornate room in which rains shimmering irrescent water and the floor is flooded. He has been bathed in the water of life and is now alive again, after having been dead all winter. He stands naked (or wearing only a loincloth) and somewhat dissoriented.
 
-<Go into as much detail as needs be>
-<Spare no detail>
-<Use Mind Mapping software to get your point across>
+He exits this room to find himself on a long processional walkway.![image](/uploads/06ed97336a2e8cd6748198d24610c047/image.png) The atmosphere and lighting are unnatural and unsetteling. The scale of eerything is huge.
 
-### Gameplay (Brief)
-<The Summary version of below>
-### Gameplay (Detailed)
-<Go into as much detail as needs be>
-<Spare no detail>
-<Combine this with the game mechanics section above>
+A large closed (and unopenable) gate stands one end, it leads to the Great City of the Dead and the Palace of [Ereshkigal](https://en.wikipedia.org/wiki/Ereshkigal) - and on the other end lies a gatehouse made of Lapis Lazuli![image](/uploads/d7877eab154b87d75f354950b4177f11/image.png). Within the context of our story, the Babylonion Ishtar Gate will have been inspired by this gate - from tales of the very few that have ever come back from Irkalla.
+
+He is being approached by two people. One an older, haggard looking man and one a beautiful young woman. The young woman identifies herself as his sister and explains that she is there to take his place. She says that she was able to bring his shepherd staff along with her on the journey to return it to him to help him on the coming journey. It's dangerous to go alone, afterall. 
+
+The man directs Dumuzid to the blue gatehouse and informs him that he is alive in the underworld and that his life will be draining away the longer he spends here.
+
+Here the player can practice moving and swinging their weapon and get a feel for how their life and magic work. There should be some innocuous things the player can hit like pottery to get a feel for attacking.
+
+Dumuzid will then enter the large cube part of the Gate and now he is a big blue box that is bigger on the inside. The gate behind him closes. It is dark but his eyes adjust quickly.
+
+The first room is rather peaceful, though dark. Light spills over the floor from a fire pit in the middle of the room creating a pattern remniscent of dancing sun rays as it passes through the arched ring around the fire pit.
+
+The walls are made of beautiful lapis and gold, the structure is as old as the earth but is well maintained. The ceiling and floors are polished obsidian reflecting the scant light with a distion.
+
+As Dumuzid moves through the room the lights cast his shadow on the walls from a low angle - it catches him by surprise and he thinks something around him is moving.
+
+Slowly he makes his way to the doorway on the other side of the room, it is a hallway leading to another room. Walking into this next room, Dumuzid feels like something is wrong, this room is identical to the last except there is a hallway on either side.
+
+Moving forward into the next room reveals yet another identical room - however this one contains something moving that is more than his shadow! A very large spider is walking slowly toward him - he could manuver around it or attack it, that choice is up to the player. Another hallway stands on the other side of this room. This hallway leads to yet another identical room but this one with a different creature and instead of a hallway on either side, this one has a hallway on right wall instead of the far wall.
+
+Should Dumuzid kill any creatures they will drop life or magic regeneration items and the room will stay cleared for the duration of the player's time in the level.
+
+As Dumuzid makes his way through these rooms he may come across a room that is otherwise empty but contains a symbol carved into stone. In another room he will find a large, locked gate similar to the one in the first room. And in yet another he will find the old man from the walkway - this is Namtar, the god of Fate and gatekeeper in the underworld. He will question Dumuzid about the password to open the gate and Dumuzid must respond with the correct symbol.
+
+Namtar will respond that the way has been cleared but that he must leave quickly. All of the enemies have vanished and fire pits have now become raging cauldrons, their fires speading to cover the entire room and their light blinding to look at directly.
+
+Dumuzid must now find his way back to the gate before being engulfed in flame. After stepping through the gate he now finds himself outside of the city. Namtar stands at the gate and returns to Dumuzi his robes saying only that this is the way of Irkalla. The robes allow Dumuzid to save his game though it takes magic to do so. Now having completed the first level the user may save their game (if they have the magic for it) and continue on through the second level maze, outside of the gatehouse. 
 
 ## Assets Needed
 
