@@ -14,7 +14,7 @@
 * Attacking enemies uses magic
 * Enemies drop health and magic recharge items
 * Creating save games uses magic (tentative)
-* Non-violent play will be possible but due to the maze structure, health contantly depleting, and potentially agressive enemies will use a different skill set than violent play.
+* Non-violent play will be possible but due to the maze structure, health constantly depleting, and potentially agressive enemies will use a different skill set than violent play.
 
 ## Targeted platforms
 * Windows/Linux
